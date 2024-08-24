@@ -1,1 +1,1 @@
-<script src="https://gist.github.com/ManoharanS45/7214308f94ee0d4e6f7f0b947a77161c.js"></script>
+.
